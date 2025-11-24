@@ -1,0 +1,166 @@
+/* ---------------- GENERAL LAYOUT ---------------- */
+.container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0a0f27, #050813);
+  color: white;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------------- TOP BAR ---------------- */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 4px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #5ecbff;
+  text-shadow: 0 0 10px rgba(94, 203, 255, 0.7);
+}
+
+.logout {
+  background: #ff4060;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.logout:hover {
+  background: #ff2c4d;
+}
+
+/* ---------------- LOADER ---------------- */
+.loaderScreen {
+  height: 100vh;
+  background: #0a0f27;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.skeletonCard {
+  width: 260px;
+  height: 150px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #1a223d 0%, #2d3c66 50%, #1a223d 100%);
+  animation: pulse 1.5s infinite;
+}
+
+.skeletonLine {
+  width: 220px;
+  height: 20px;
+  margin-top: 12px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #1a223d 0%, #2d3c66 50%, #1a223d 100%);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* ---------------- CENTER CONTENT ---------------- */
+.centerBox {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.heading {
+  font-size: 42px;
+  font-weight: 700;
+  background: linear-gradient(to right, #5ecbff, #7aecff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.sub {
+  font-size: 18px;
+  opacity: 0.8;
+  margin: 10px auto 30px;
+  max-width: 700px;
+}
+
+/* ---------------- ANIMATIONS ---------------- */
+.animationRow {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+.animWrap {
+  text-align: center;
+}
+
+.anim {
+  width: 180px;
+  height: 180px;
+  filter: drop-shadow(0 0 12px rgba(94, 203, 255, 0.6));
+}
+
+.animLabel {
+  margin-top: -10px;
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* ---------------- BUTTONS ---------------- */
+.actionButtons {
+  margin-top: 40px;
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.neonBtn {
+  padding: 18px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #5ecbff, #3aa4ff);
+  color: #000;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+  box-shadow: 0 0 12px rgba(94, 203, 255, 0.8);
+}
+.neonBtn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(94, 203, 255, 1);
+}
+
+/* ---------------- FEATURE BOX ---------------- */
+.featureBox {
+  margin: 50px auto;
+  width: 70%;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(94, 203, 255, 0.3);
+  box-shadow: 0 0 15px rgba(94, 203, 255, 0.2);
+  backdrop-filter: blur(12px);
+}
+
+.featureBox h3 {
+  color: #5ecbff;
+  margin-bottom: 15px;
+}
+
+.featureBox ul {
+  list-style: none;
+  padding: 0;
+}
+
+.featureBox li {
+  margin: 6px 0;
+  font-size: 16px;
+  opacity: 0.9;
+}

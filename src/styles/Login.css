@@ -1,0 +1,103 @@
+/* Background */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  animation: bgMove 8s infinite alternate ease-in-out;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Card */
+.login-card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+/* Input Styling */
+.login-input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.85);
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-input:focus {
+  background: #fff;
+  box-shadow: 0 0 8px rgba(255,255,255,0.9);
+  transform: scale(1.02);
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.login-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(255,255,255,0.5);
+}
+
+/* Disabled button */
+.login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Colorful small loader inside button */
+.loader-circle {
+  width: 20px;
+  height: 20px;
+  border: 3px solid transparent;
+  border-top: 3px solid #ff6b6b;
+  border-right: 3px solid #f06595;
+  border-bottom: 3px solid #845ef7;
+  border-left: 3px solid #339af0;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+  margin: auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

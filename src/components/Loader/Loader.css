@@ -1,0 +1,43 @@
+.loader-wrapper {
+  position: fixed;      /* Always centered */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.7); /* soft overlay */
+  backdrop-filter: blur(3px);
+  z-index: 9999;
+}
+
+/* Colorful animated loader */
+.colorful-loader {
+  width: 70px;
+  height: 70px;
+  border: 8px solid transparent;
+  border-top: 8px solid #ff6b6b;     /* red */
+  border-right: 8px solid #f06595;   /* pink */
+  border-bottom: 8px solid #845ef7;  /* purple */
+  border-left: 8px solid #339af0;    /* blue */
+
+  border-radius: 50%;
+  animation: spin 1s linear infinite, pulse 1.2s ease-in-out infinite alternate;
+}
+
+/* spinning motion */
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* glowing effect */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0px rgba(0,0,0,0.2);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  }
+}

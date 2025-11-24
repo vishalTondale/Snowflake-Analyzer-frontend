@@ -1,0 +1,153 @@
+/* PAGE BACKGROUND */
+.page {
+  height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #1e1e2f, #0d0d16 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  font-family: "Poppins", sans-serif;
+}
+
+/* FLOATING ICONS */
+.floating1,
+.floating2 {
+  position: absolute;
+  color: #00eaff;
+  opacity: 0.4;
+  animation: float 6s infinite ease-in-out;
+}
+
+.floating1 {
+  top: 10%;
+  left: 5%;
+}
+
+.floating2 {
+  bottom: 15%;
+  right: 8%;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-18px); }
+  100% { transform: translateY(0px); }
+}
+
+/* LOGIN CARD */
+.card {
+  width: 400px;
+  padding: 34px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.17);
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.title {
+  font-size: 26px;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.subtitle {
+  text-align: center;
+  color: #bfc6d0;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* FORM GROUP WITH ICONS */
+.formGroup {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #9bb3c6;
+}
+
+/* INPUTS */
+.input {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.25);
+  color: #e8f1ff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input::placeholder {
+  color: #8394a8;
+}
+
+.input:focus {
+  border-color: #00eaff;
+  background: rgba(0, 0, 0, 0.35);
+  box-shadow: 0 0 10px rgba(0, 238, 255, 0.3);
+}
+
+/* BUTTON */
+.button {
+  margin-top: 8px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #061018;
+  font-weight: 600;
+  background: linear-gradient(90deg, #00eaff, #00ff95);
+  transition: 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 14px rgba(0, 255, 210, 0.5);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* LOADER */
+.loader {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid rgba(0, 0, 0, 0.3);
+  border-top-color: #000;
+  animation: spin 0.7s linear infinite;
+  margin: auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.note {
+  margin-top: 14px;
+  text-align: center;
+  color: #8093a8;
+  font-size: 12px;
+}

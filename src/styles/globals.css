@@ -1,0 +1,92 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#f8fafc;color:#0f1724}
+input,select,button{padding:8px;border-radius:6px;border:1px solid #e2e8f0}
+button{cursor:pointer}
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  background-color: #f5f7fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #0d1b2a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sidebar a {
+  color: #e0e1dd;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #1b263b;
+}
+
+.sidebar a.active {
+  background: #778da9;
+  font-weight: 600;
+}
+
+/* Page container */
+.page {
+  flex: 1;
+  padding: 40px;
+}
+
+/* Page title */
+.page h1 {
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn-main {
+  background: #1b263b;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #415a77;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}

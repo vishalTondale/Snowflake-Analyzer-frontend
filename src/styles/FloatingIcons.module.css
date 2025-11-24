@@ -1,0 +1,20 @@
+/* src/styles/FloatingIcons.module.css */
+.wrap { position: absolute; pointer-events: none; inset:0; }
+.box {
+  position: absolute;
+  left: 40px;
+  top: 60px;
+  color: rgba(0,238,255,0.14);
+  filter: blur(1px);
+  animation: float 6s ease-in-out infinite;
+}
+.shield {
+  position: absolute;
+  right: 80px;
+  bottom: 120px;
+  color: rgba(123,0,255,0.14);
+  filter: blur(1px);
+  animation: float2 7s ease-in-out infinite;
+}
+@keyframes float { 0%{transform:translateY(0)}50%{transform:translateY(-18px)}100%{transform:translateY(0)} }
+@keyframes float2 { 0%{transform:translateY(0)}50%{transform:translateY(20px)}100%{transform:translateY(0)} }
